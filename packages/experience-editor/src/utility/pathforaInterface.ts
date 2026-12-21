@@ -90,7 +90,7 @@ export class PathforaHandler {
       document.cookie =
         "test-seerid=test-lytics-uid; expires=" +
         expires.toUTCString() +
-        "; path=/; SameSite=Lax";
+        "; path=/; SameSite=Lax; Secure";
 
       (window as any).jstag = (window as any).jstag || jstagShim;
       console.log("JSTAG initialized");
